@@ -7,9 +7,6 @@
 | Commit / branch регресс-набора | 2052b353be2dcc994364f30aa6cd813652b2f4b4 / regression-test-suite |
 | Сборка | x64 setup, установлено для пользователя |
 | ОС | Windows 11 (10.0.26300), x64, логическое разрешение 1707×1067, масштаб 150% |
-| %RT% / %APP% | C:\ai-projects\LogGrokCore\tests\regression / C:\Users\lenat\AppData\Local\Programs\LogGrokX |
-| %DATA% / %LOGS% | C:\Users\lenat\AppData\Local\LogGrokX\Data / C:\Users\lenat\AppData\Local\LogGrokX |
-| %TEMP% / резервная копия | C:\Users\lenat\AppData\Local\Temp / C:\Users\lenat\AppData\Local\Temp\lgx-backup\2026-11-15_0746_1.7.5 |
 | Начало / окончание | 2026-11-15 07:46 / 2026-11-15 17:22 |
 | Исполнитель | AI-агент Kimi Code |
 | Сеть | github.com:443 и msdl.microsoft.com:443 доступны |
