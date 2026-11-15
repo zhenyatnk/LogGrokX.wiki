@@ -32,30 +32,30 @@
 ## Дефекты
 | ID | Серьёзность | Кейсы | Краткое описание |
 |---|---|---|---|
-| D-01 | S3 | RT-ALT-002 | Alt+клик по path не захватывает Windows-путь C:	emp\data |
-| D-02 | S3 | RT-ALT-002 | Alt+клик по внешней квадратной скобке не создаёт поиск |
-| D-03 | S3 | RT-B64-001 | После Decode Base64 у quoted whole value остаются кавычки |
-| D-04 | S3 | RT-B64-008 | DetectHex=false из YAML не применяется к открытому hex.log |
-| D-05 | S2 | RT-ENC-001 | UTF-16LE без BOM распознаётся как однобайтовый текст |
-| D-06 | S3 | RT-FMT-002 | Японский текст M05 отображается квадратами |
-| D-07 | S3 | RT-FMT-005 | TimeField не учитывает регистр имени поля |
-| D-08 | S2 | RT-HEX-002 | Decode HEX изменяет имя свойства JSON |
-| D-09 | S4 | RT-JSN-001 | J01 и J02 открываются развёрнутыми вместо исходного свёрнутого состояния |
-| D-10 | S2 | RT-LRG-001 | Открытие файла 1 ГБ потребляет почти столько же памяти, сколько занимает файл |
-| D-11 | S2 | RT-PRF-001, RT-FMT-007 | Переключение на Venn останавливает загрузку venn.log на 3 из 5 строк |
-| D-12 | S3 | RT-PRF-003 | Broken применяется как plain text без Profile change failed и без сохранения Classic |
-| D-13 | S3 | RT-PRF-003, RT-SET-002 | Hot reload не применяет ручные изменения appsettings.yaml (профили, цвета, SelectedProfile) |
-| D-15 | S1 | RT-SET-003 | Запуск с некорректным YAML завершается необработанным InvalidDataException |
-| D-16 | S3 | RT-SRCH-002 | Regex order \d+$ не находит строки order 1–3 |
-| D-17 | S4 | RT-THR-002 | Начальный поиск в Group by thread уже ограничен текущей строкой G01 |
-| D-18 | S3 | RT-VM-001 | Preview применяет только выбранный список маппинга вместо всех включённых списков |
-| D-19 | S2 | RT-BIG-002 | Режим Wrap не разбивает длинные строки на визуальные строки по BigLineSize |
-| D-20 | S3 | RT-CLR-002 | Правило цвета в конце списка сохраняется в YAML, но не применяется к открытому документу |
-| D-21 | S4 | RT-ENC-003, RT-TML-004 | Файл нулевой длины отображается как одна пустая запись и одна строка таймлайна |
-| D-22 | S3 | RT-LCH-003 | Copy Full Path возвращает относительный путь, переданный в командной строке |
-| D-23 | S3 | RT-THM-001 | В заголовке отсутствует кнопка Toggle light / dark theme |
-| D-24 | S3 | RT-VM-003 | Пустой элемент value mapping не вызывает ошибку валидации |
-| D-25 | S3 | RT-LRG-005 | Открытый лог блокируется для переименования и удаления |
+| [D-01](https://github.com/zhenyatnk/LogGrokX/issues/103) | S3 | RT-ALT-002 | Alt+клик по path не захватывает Windows-путь C:	emp\data |
+| [D-02](https://github.com/zhenyatnk/LogGrokX/issues/104) | S3 | RT-ALT-002 | Alt+клик по внешней квадратной скобке не создаёт поиск |
+| [D-03](https://github.com/zhenyatnk/LogGrokX/issues/105) | S3 | RT-B64-001 | После Decode Base64 у quoted whole value остаются кавычки |
+| [D-04](https://github.com/zhenyatnk/LogGrokX/issues/106) | S3 | RT-B64-008 | DetectHex=false из YAML не применяется к открытому hex.log |
+| [D-05](https://github.com/zhenyatnk/LogGrokX/issues/107) | S2 | RT-ENC-001 | UTF-16LE без BOM распознаётся как однобайтовый текст |
+| [D-06](https://github.com/zhenyatnk/LogGrokX/issues/108) | S3 | RT-FMT-002 | Японский текст M05 отображается квадратами |
+| [D-07](https://github.com/zhenyatnk/LogGrokX/issues/109) | S3 | RT-FMT-005 | TimeField не учитывает регистр имени поля |
+| [D-08](https://github.com/zhenyatnk/LogGrokX/issues/110) | S2 | RT-HEX-002 | Decode HEX изменяет имя свойства JSON |
+| [D-09](https://github.com/zhenyatnk/LogGrokX/issues/111) | S4 | RT-JSN-001 | J01 и J02 открываются развёрнутыми вместо исходного свёрнутого состояния |
+| [D-10](https://github.com/zhenyatnk/LogGrokX/issues/112) | S2 | RT-LRG-001 | Открытие файла 1 ГБ потребляет почти столько же памяти, сколько занимает файл |
+| [D-11](https://github.com/zhenyatnk/LogGrokX/issues/113) | S2 | RT-PRF-001, RT-FMT-007 | Переключение на Venn останавливает загрузку venn.log на 3 из 5 строк |
+| [D-12](https://github.com/zhenyatnk/LogGrokX/issues/114) | S3 | RT-PRF-003 | Broken применяется как plain text без Profile change failed и без сохранения Classic |
+| [D-13](https://github.com/zhenyatnk/LogGrokX/issues/115) | S3 | RT-PRF-003, RT-SET-002 | Hot reload не применяет ручные изменения appsettings.yaml (профили, цвета, SelectedProfile) |
+| [D-15](https://github.com/zhenyatnk/LogGrokX/issues/116) | S1 | RT-SET-003 | Запуск с некорректным YAML завершается необработанным InvalidDataException |
+| [D-16](https://github.com/zhenyatnk/LogGrokX/issues/117) | S3 | RT-SRCH-002 | Regex order \d+$ не находит строки order 1–3 |
+| [D-17](https://github.com/zhenyatnk/LogGrokX/issues/118) | S4 | RT-THR-002 | Начальный поиск в Group by thread уже ограничен текущей строкой G01 |
+| [D-18](https://github.com/zhenyatnk/LogGrokX/issues/119) | S3 | RT-VM-001 | Preview применяет только выбранный список маппинга вместо всех включённых списков |
+| [D-19](https://github.com/zhenyatnk/LogGrokX/issues/120) | S2 | RT-BIG-002 | Режим Wrap не разбивает длинные строки на визуальные строки по BigLineSize |
+| [D-20](https://github.com/zhenyatnk/LogGrokX/issues/121) | S3 | RT-CLR-002 | Правило цвета в конце списка сохраняется в YAML, но не применяется к открытому документу |
+| [D-21](https://github.com/zhenyatnk/LogGrokX/issues/122) | S4 | RT-ENC-003, RT-TML-004 | Файл нулевой длины отображается как одна пустая запись и одна строка таймлайна |
+| [D-22](https://github.com/zhenyatnk/LogGrokX/issues/123) | S3 | RT-LCH-003 | Copy Full Path возвращает относительный путь, переданный в командной строке |
+| [D-23](https://github.com/zhenyatnk/LogGrokX/issues/124) | S3 | RT-THM-001 | В заголовке отсутствует кнопка Toggle light / dark theme |
+| [D-24](https://github.com/zhenyatnk/LogGrokX/issues/125) | S3 | RT-VM-003 | Пустой элемент value mapping не вызывает ошибку валидации |
+| [D-25](https://github.com/zhenyatnk/LogGrokX/issues/126) | S3 | RT-LRG-005 | Открытый лог блокируется для переименования и удаления |
 
 ## Заблокированные и пропущенные
 | Кейс | Статус | Причина |
